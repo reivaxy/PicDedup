@@ -1,4 +1,4 @@
-# PicDedup
+# PicDedup for Windows
 
 Find **exact duplicate photos and videos**, choose which copies to keep, and move
 the rest to the Windows Recycle Bin. Nothing is recycled without your confirmation.
